@@ -1,0 +1,8 @@
+# Go
+*.exe
+go.work
+main.test
+
+# Env & Logs
+.env
+*.log
